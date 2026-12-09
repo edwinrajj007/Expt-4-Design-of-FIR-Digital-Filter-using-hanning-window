@@ -1,6 +1,5 @@
 # Design-of-FIR-Filters-using-hanning-window
 
-#DESIGN OF FIR DIGITAL FILTER 
 
 # AIM: 
           
@@ -64,7 +63,7 @@ title('Frequency Response of FIR LPF using Hanning Window');
 
 
 # OUTPUT
-<img width="761" height="722" alt="image" src="https://github.com/user-attachments/assets/438f1c78-d3e9-4bca-8c91-0a94779a1379" />
+<img width="710" height="577" alt="WhatsApp Image 2026-12-09 at 11 38 50 PM" src="https://github.com/user-attachments/assets/00fa47d8-eb84-4f66-9d2f-5653bbfbff12" />
 
 # RESULT
 Thus, the FIR Low-Pass Filter using the Hanning Window was successfully designed and implemented in Scilab.
